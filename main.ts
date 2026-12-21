@@ -22,6 +22,14 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Windvalley Run — ring pilot of the green coast.
+// Three sorties over a patchwork valley, a canyon range and a lighthouse
+// coast: thread every gate, mind the fuel and the stall, then put the
+// little bush plane down on the runway for the landing score.
+const GAME_TITLE = 'Windvalley Run';
+const GAME_TAGLINE = 'ring pilot of the green coast';
+console.log(`${GAME_TITLE} — ${GAME_TAGLINE}: handing the game in.`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
