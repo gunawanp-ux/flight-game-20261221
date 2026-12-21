@@ -29,6 +29,12 @@ const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const GAME_TITLE = 'Windvalley Run';
 const GAME_TAGLINE = 'ring pilot of the green coast';
 console.log(`${GAME_TITLE} — ${GAME_TAGLINE}: handing the game in.`);
+const SORTIES: readonly string[] = [
+  'Valley Ring Run — learn the rings over the green valley',
+  'Canyon Dash — thread the narrow canyon at full speed',
+  'Coastal Mail Run — deliver the post along the shoreline',
+];
+console.log(`Three sorties ready for takeoff: ${SORTIES.join(' | ')}`);
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
