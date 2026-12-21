@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windvalley Run — ring pilot of the green coast</title>
+<meta name="description" content="A complete offline flight game: thread ring gates over a coastal valley, mind fuel and damage, and land the bush plane home.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2e6fd8; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Windvalley Run flight game. Press 1, 2 or 3 to choose a sortie, Enter to take off. Arrow keys or mouse pitch and bank, W and S throttle, F flaps, B brakes, P pause."></canvas>
+<p id="status" role="status" aria-live="polite">Windvalley Run: choose a sortie with 1, 2 or 3, then press Enter to fly.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
